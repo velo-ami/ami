@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        <title>About — Aminah Ip</title>
+        <meta
+            name="description"
+            content="Explore Ami's bedroom, interests and coding story."
+        />
+        <meta property="og:title" content="About — Aminah Ip" />
+        <meta
+            property="og:description"
+            content="Explore Ami's bedroom, interests and coding story."
+        />
+        <meta property="og:type" content="website" />
+        <meta name="twitter:card" content="summary" />
+
+        <link rel="icon" href="favicon.ico" />
+        <link rel="stylesheet" href="layout-helpers.css" />
+        <link rel="stylesheet" href="style.css" />
+
+        <script defer src="shared.js"></script>
+        <script defer src="script.js"></script>
+
+        <!-- Small adjustments for native HTML pop-ups. -->
+        <style>
+            dialog.room-popup {
+                position: fixed;
+                inset: 0;
+                margin: auto;
+                width: min(32rem, calc(100% - 2rem));
+                max-height: calc(100dvh - 2rem);
+                overflow-y: auto;
+                padding: 1.5rem;
+                color: var(--foreground);
+                background: var(--card);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+                box-shadow: 4px 4px 0 var(--secondary);
+            }
+
+            dialog.room-popup::backdrop {
+                background: color-mix(
+                    in oklab,
+                    var(--foreground) 45%,
+                    transparent
+                );
+            }
+
+            dialog.room-popup form {
+                margin-top: 1rem;
+            }
+        </style>
+    </head>
+
+    <body data-page="about" data-base="">
+        <main class="site-content box min-w-0">
+            <section aria-labelledby="about-title">
+                <h2
+                    id="about-title"
+                    class="font-pixel mb-4 border-b border-dashed border-border pb-2 text-xl text-primary"
+                >
+                    about me
+                </h2>
+
+                <p class="mb-3 text-sm text-muted-foreground">
+                    welcome to my room ✦
+                </p>
+
+                <!-- Keep the whole drawing visible: no cropping. -->
+                <div class="about-room">
+                    <img
+                        src="images/about.png"
+                        alt="Purple line drawing of Ami's bedroom: game posters, gaming PC, world map, bookshelf with a motorbike, and her cat asleep on the bed"
+                        width="1670"
+                        height="942"
+                    />
+
+                    <!-- Percentages place buttons over the objects. -->
+                    <button
+                        type="button"
+                        class="room-spot"
+                        style="left: 12%; top: 21%; width: 19.5%; height: 23.5%"
+                        data-room-dialog="games-dialog"
+                        aria-label="Open game poster"
+                    >
+                        <span class="room-dot" aria-hidden="true"></span>
+                        <span class="room-tag font-pixel">poster</span>
+                    </button>
+
+                    <button
+                        type="button"
+                        class="room-spot"
+                        style="left: 11%; top: 48%; width: 21%; height: 17%"
+                        data-room-dialog="coding-dialog"
+                        aria-label="Open my PC"
+                    >
+                        <span class="room-dot" aria-hidden="true"></span>
+                        <span class="room-tag font-pixel">my pc</span>
+                    </button>
+
+                    <button
+                        type="button"
+                        class="room-spot"
+                        style="left: 65%; top: 38%; width: 14%; height: 43%"
+                        data-room-dialog="books-dialog"
+                        aria-label="Open bookshelf"
+                    >
+                        <span class="room-dot" aria-hidden="true"></span>
+                        <span class="room-tag font-pixel">bookshelf</span>
+                    </button>
+
+                    <button
+                        type="button"
+                        class="room-spot"
+                        style="left: 67%; top: 25.5%; width: 10%; height: 11%"
+                        data-room-dialog="bike-dialog"
+                        aria-label="Open Lego motorbike"
+                    >
+                        <span class="room-dot" aria-hidden="true"></span>
+                        <span class="room-tag font-pixel">motorbike figurine</span>
+                    </button>
+
+                    <button
+                        type="button"
+                        class="room-spot"
+                        style="left: 48.5%; top: 63%; width: 8%; height: 9%"
+                        data-room-dialog="cat-dialog"
+                        aria-label="Open my cat"
+                    >
+                        <span class="room-dot" aria-hidden="true"></span>
+                        <span class="room-tag font-pixel">my cat</span>
+                    </button>
+
+                    <button
+                        type="button"
+                        class="room-spot"
+                        style="left: 38%; top: 25%; width: 24%; height: 24.5%"
+                        data-room-dialog="languages-dialog"
+                        aria-label="Open language map"
+                    >
+                        <span class="room-dot" aria-hidden="true"></span>
+                        <span class="room-tag font-pixel">map</span>
+                    </button>
+                </div>
+
+                <!-- These buttons open the same pop-ups on phones. -->
+                <div class="mt-3 flex flex-wrap gap-2">
+                    <button
+                        type="button"
+                        class="blog-tag"
+                        data-room-dialog="games-dialog"
+                    >
+                        game poster
+                    </button>
+                    <button
+                        type="button"
+                        class="blog-tag"
+                        data-room-dialog="coding-dialog"
+                    >
+                        my pc
+                    </button>
+                    <button
+                        type="button"
+                        class="blog-tag"
+                        data-room-dialog="books-dialog"
+                    >
+                        bookshelf
+                    </button>
+                    <button
+                        type="button"
+                        class="blog-tag"
+                        data-room-dialog="bike-dialog"
+                    >
+                        lego motorbike
+                    </button>
+                    <button
+                        type="button"
+                        class="blog-tag"
+                        data-room-dialog="cat-dialog"
+                    >
+                        my cat
+                    </button>
+                    <button
+                        type="button"
+                        class="blog-tag"
+                        data-room-dialog="languages-dialog"
+                    >
+                        language map
+                    </button>
+                </div>
+
+                <!-- EDIT: games you play. -->
+                <dialog
+                    id="games-dialog"
+                    class="room-popup"
+                    aria-labelledby="games-title"
+                >
+                    <h3
+                        id="games-title"
+                        class="font-editorial text-2xl text-primary"
+                    >
+                        poster
+                    </h3>
+                    <div class="mt-3 space-y-2 text-sm leading-relaxed">
+                        <p>
+                            Games I play!
+                        </p>
+                        <p>
+                            Mostly play league of legends, and valorant at times. Maining Sett and Briar on League, and Reyna on Valorant (:  (#chud4life)
+                        </p>
+                    </div>
+                    <form method="dialog">
+                        <button class="pop-btn" type="submit">close</button>
+                    </form>
+                </dialog>
+
+                <!-- EDIT: your coding origin story. -->
+                <dialog
+                    id="coding-dialog"
+                    class="room-popup"
+                    aria-labelledby="coding-title"
+                >
+                    <h3
+                        id="coding-title"
+                        class="font-editorial text-2xl text-primary"
+                    >
+                        how I got into coding 💻
+                    </h3>
+                    <div class="mt-3 space-y-2 text-sm leading-relaxed">
+                        <p>Placeholder: my coding origin story goes here.</p>
+                        <p>
+                            It started with curiosity about how things work —
+                            and never stopped.
+                        </p>
+                    </div>
+                    <form method="dialog">
+                        <button class="pop-btn" type="submit">close</button>
+                    </form>
+                </dialog>
+
+                <!-- EDIT: your current read. -->
+                <dialog
+                    id="books-dialog"
+                    class="room-popup"
+                    aria-labelledby="books-title"
+                >
+                    <h3
+                        id="books-title"
+                        class="font-editorial text-2xl text-primary"
+                    >
+                        on my shelf 📚
+                    </h3>
+                    <div class="mt-3 space-y-2 text-sm leading-relaxed">
+                        <p>
+                            Currently reading: placeholder title by placeholder author.
+                        </p>
+                        <p>
+                            I love books that teach me something new
+                            or take me somewhere far away.
+                        </p>
+                    </div>
+                    <form method="dialog">
+                        <button class="pop-btn" type="submit">close</button>
+                    </form>
+                </dialog>
+
+                <!-- EDIT: your motorbike interests. -->
+                <dialog
+                    id="bike-dialog"
+                    class="room-popup"
+                    aria-labelledby="bike-title"
+                >
+                    <h3
+                        id="bike-title"
+                        class="font-editorial text-2xl text-primary"
+                    >
+                        motorbikes 🏍
+                    </h3>
+                    <div class="mt-3 space-y-2 text-sm leading-relaxed">
+                        <p>
+                            I love motorbikes — this little Lego build
+                            is my favourite shelf piece.
+                        </p>
+                        <p>
+                            One day the real thing will be parked outside.
+                        </p>
+                    </div>
+                    <form method="dialog">
+                        <button class="pop-btn" type="submit">close</button>
+                    </form>
+                </dialog>
+
+                <!-- EDIT: your cat's name and personality. -->
+                <dialog
+                    id="cat-dialog"
+                    class="room-popup"
+                    aria-labelledby="cat-title"
+                >
+                    <h3
+                        id="cat-title"
+                        class="font-editorial text-2xl text-primary"
+                    >
+                        meet my cat 🐱
+                    </h3>
+                    <div class="mt-3 space-y-2 text-sm leading-relaxed">
+                        <p>
+                            Placeholder: my cat's name and a fun fact go here.
+                        </p>
+                        <p>
+                            Official debugging buddy and part-time keyboard warmer.
+                        </p>
+                    </div>
+                    <form method="dialog">
+                        <button class="pop-btn" type="submit">close</button>
+                    </form>
+                </dialog>
+
+                <!-- EDIT: languages you speak or are learning. -->
+                <dialog
+                    id="languages-dialog"
+                    class="room-popup"
+                    aria-labelledby="languages-title"
+                >
+                    <h3
+                        id="languages-title"
+                        class="font-editorial text-2xl text-primary"
+                    >
+                        languages I'm learning 🌍
+                    </h3>
+                    <div class="mt-3 space-y-2 text-sm leading-relaxed">
+                        <p>
+                            Every flag is a language I speak or I'm learning.
+                        </p>
+                        <p>
+                            Placeholder: my languages and levels go here.
+                        </p>
+                    </div>
+                    <form method="dialog">
+                        <button class="pop-btn" type="submit">close</button>
+                    </form>
+                </dialog>
+            </section>
+        </main>
+    </body>
+</html>

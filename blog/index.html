@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        <title>Blog — Aminah Ip</title>
+        <meta
+            name="description"
+            content="Ami's notes on university, placements, projects and everyday life."
+        />
+        <meta property="og:title" content="Blog — Aminah Ip" />
+        <meta
+            property="og:description"
+            content="Ami's notes on university, placements, projects and everyday life."
+        />
+        <meta property="og:type" content="website" />
+        <meta name="twitter:card" content="summary" />
+
+        <link rel="icon" href="../favicon.ico" />
+        <link rel="stylesheet" href="../layout-helpers.css" />
+        <link rel="stylesheet" href="../style.css" />
+
+        <script defer src="../shared.js"></script>
+        <script defer src="../script.js"></script>
+    </head>
+
+    <body data-page="blog" data-base="../">
+        <main class="site-content box min-w-0">
+            <section aria-labelledby="blog-title">
+                <h2
+                    id="blog-title"
+                    class="font-pixel mb-4 border-b border-dashed border-border pb-2 text-xl text-primary"
+                >
+                    blog / notes
+                </h2>
+
+                <!-- One list item per post. -->
+                <ul class="space-y-4">
+
+                    <!-- EDIT: photo, title, summary and tags. -->
+                    <li>
+                        <a class="blog-card" href="honeypot-30-days.html">
+                            <div class="blog-thumb">
+                                <img
+                                    src="../images/blog-photo-1.jpg"
+                                    alt="Server rack lights"
+                                    loading="lazy"
+                                />
+                            </div>
+
+                            <div class="min-w-0">
+                                <p
+                                    class="font-pixel text-[10px] text-muted-foreground"
+                                >
+                                    <time datetime="2026-10-12">2026-10-12</time>
+                                </p>
+
+                                <h3 class="blog-card-title">
+                                    What my honeypot caught in 30 days
+                                </h3>
+
+                                <p class="text-sm">
+                                    A month of experiments, unexpected visitors
+                                    and lessons from my security project.
+                                </p>
+
+                                <ul
+                                    class="mt-2 flex flex-wrap gap-1.5"
+                                    aria-label="Tags"
+                                >
+                                    <li class="blog-tag">#project</li>
+                                </ul>
+                            </div>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="blog-card" href="first-ctf-team-lead.html">
+                            <div class="blog-thumb">
+                                <img
+                                    src="../images/blog-photo-2.jpg"
+                                    alt="Laptop with code"
+                                    loading="lazy"
+                                />
+                            </div>
+
+                            <div class="min-w-0">
+                                <p
+                                    class="font-pixel text-[10px] text-muted-foreground"
+                                >
+                                    <time datetime="2026-08-03">2026-08-03</time>
+                                </p>
+
+                                <h3 class="blog-card-title">
+                                    Notes from my first CTF as team lead
+                                </h3>
+
+                                <p class="text-sm">
+                                    Finding my feet as a team lead, one puzzle
+                                    and one late-night breakthrough at a time.
+                                </p>
+
+                                <ul
+                                    class="mt-2 flex flex-wrap gap-1.5"
+                                    aria-label="Tags"
+                                >
+                                    <li class="blog-tag">#uni</li>
+                                    <li class="blog-tag">#slice of life</li>
+                                </ul>
+                            </div>
+                        </a>
+                    </li>
+
+                    <!-- A post can have no cover photo. -->
+                    <li>
+                        <a
+                            class="blog-card"
+                            href="least-privilege-houseplants.html"
+                        >
+                            <div class="blog-thumb">
+                                <span class="font-pixel text-xs">
+                                    no photo ✦
+                                </span>
+                            </div>
+
+                            <div class="min-w-0">
+                                <p
+                                    class="font-pixel text-[10px] text-muted-foreground"
+                                >
+                                    <time datetime="2026-05-21">2026-05-21</time>
+                                </p>
+
+                                <h3 class="blog-card-title">
+                                    Least privilege, explained with houseplants
+                                </h3>
+
+                                <p class="text-sm">
+                                    A little everyday analogy that helped
+                                    a security concept finally click.
+                                </p>
+
+                                <ul
+                                    class="mt-2 flex flex-wrap gap-1.5"
+                                    aria-label="Tags"
+                                >
+                                    <li class="blog-tag">#placement</li>
+                                    <li class="blog-tag">#school</li>
+                                </ul>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </main>
+    </body>
+</html>
