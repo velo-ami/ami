@@ -119,7 +119,7 @@
                 <span aria-hidden="true">›</span>
                 <input
                     readonly
-                    aria-label="Changelog input — read only"
+                    aria-label="Changelog input - read only"
                     value="just leaving a little update…"
                 />
             </div>
@@ -129,129 +129,14 @@
     // Oldest first. Add future updates at the bottom.
     const updates = [
         [
-            "2026-11-26",
-            "26 nov 26",
-            "site launched ✦"
-        ],
-        [
-            "2026-11-27",
-            "27 nov 26",
-            "blog posts support photos"
-        ],
-        [
-            "2026-11-27",
-            "27 nov 26",
-            "certs are now flip cards"
-        ],
-        [
-            "2026-11-27",
-            "27 nov 26",
-            "new layout: nav under title"
-        ],
-        [
-            "2026-11-30",
+            "30-11-2026",
             "30 nov 26",
-            "changelog got a little chatroom makeover!"
+            "the about page is now my bedroom - click things to explore ✦"
         ],
         [
-            "2026-11-30",
-            "30 nov 26",
-            "a new greeting, serif lettering & a spot for my photo (:"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "added my real experience & grouped roles into sub-timelines"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "big glow-up! folders, stickers, a typing intro & bouncy buttons ✦"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "blog posts got their own pages & tags, plus a new links showcase"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "project journals are open! sidebar windows on every page & a centred links carousel ✦"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "updated my heading: 2nd year electronic and computer engineer"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "a red-led palette, a simpler intro & softer square links — with notes below the slider ✦"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "out with the dusty purple, in with cherry red & coral pink! brighter, not neon ✦"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "purple is back — deeper & richer, alongside cherry red and charcoal ✦"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "back to my original soft-purple colours & charcoal ✦"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "retro desktop is here — crisp windows, purple title bars & squared tabs ✦"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "original rounded layout restored — exploring colour combinations only ✦"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "phone-friendly pages, tidier links & newest updates at the bottom ✦"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "links sit to the right with a little 'what to say' note on the left ✦"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "the showcased link's name & note now sit centred ✦"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "a wider page, widgets on the right, more blog photos & soft heading lines ✦"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "a new about page (under construction!) & a currently learning window ✦"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "the about page is now my bedroom — click things to explore ✦"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "my room is now a purple line drawing — and my cat is napping on the bed ✦"
-        ],
-        [
-            "2026-11-30",
-            "30 nov 26",
-            "my room is lavender lines on black paper again — 2D outlines only ✦"
+            "03-12-2026",
+            "03 dec 26",
+            "Website hosted on GitHub! ✦"
         ]
     ];
 
